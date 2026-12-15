@@ -1,51 +1,46 @@
 <?php
 
-namespace App\Http\Controllers;
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
 
-use Illuminate\Http\Request;
-use App\Models\Product;
-
-class CartController extends Controller
+return new class extends Migration
 {
-    // Tampilkan keranjang
-    public function index()
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
     {
-        $cart = session()->get('cart', []);
-        return view('user.cart.index', compact('cart'));
+        Schema::create('orders', function (Blueprint $table) {
+            $table->id(); // order_id
+
+            // Relasi ke users
+            $table->foreignId('user_id')
+                ->constrained()
+                ->onDelete('cascade');
+
+            // Relasi ke mitras
+            $table->foreignId('mitra_id')
+                ->nullable()
+                ->constrained('mitras')
+                ->nullOnDelete();
+
+            // Data pesanan
+            $table->decimal('total_harga', 15, 2);
+            $table->decimal('ongkir', 15, 2)->default(0);
+            $table->string('metode_pembayaran');
+            $table->text('alamat_pengiriman');
+            $table->string('status_order')->default('menunggu_konfirmasi');
+
+            $table->timestamps();
+        });
     }
 
-    // Tambah ke keranjang
-    public function add(Product $product)
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
     {
-        $cart = session()->get('cart', []);
-
-        if (isset($cart[$product->id])) {
-            $cart[$product->id]['qty']++;
-        } else {
-            $cart[$product->id] = [
-                'nama' => $product->nama_produk,
-                'harga' => $product->harga,
-                'foto' => $product->foto_produk,
-                'qty' => 1,
-                'mitra_id' => $product->mitra_id,
-            ];
-        }
-
-        session()->put('cart', $cart);
-
-        return back()->with('success', 'Produk ditambahkan ke keranjang!');
+        Schema::dropIfExists('orders');
     }
-
-    // Hapus item dari keranjang
-    public function remove($id)
-    {
-        $cart = session()->get('cart', []);
-
-        if (isset($cart[$id])) {
-            unset($cart[$id]);
-            session()->put('cart', $cart);
-        }
-
-        return back()->with('success', 'Produk dihapus dari keranjang.');
-    }
-}
+};

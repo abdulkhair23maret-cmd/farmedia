@@ -43,6 +43,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('/keranjang', [CartController::class, 'index'])->name('user.cart.index');
     Route::post('/keranjang/add/{product}', [CartController::class, 'add'])->name('cart.add');
     Route::post('/keranjang/remove/{id}', [CartController::class, 'remove'])->name('cart.remove');
+    Route::get('/live-search', [App\Http\Controllers\UserBerandaController::class, 'liveSearch'])->name('live.search');
 
     // Redirect otomatis setelah login sesuai role
     Route::get('/home', function () {

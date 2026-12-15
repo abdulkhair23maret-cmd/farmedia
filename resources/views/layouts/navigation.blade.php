@@ -1,5 +1,5 @@
 <nav x-data="{ open: false }"
-     class="bg-gradient-to-r from-emerald-700 via-emerald-600 to-emerald-500 text-white shadow">
+     class="bg-gradient-to-r from-emerald-700 via-emerald-600 to-emerald-500 text-white shadow sticky top-0 w-full z-50">
 
     @php
         use Illuminate\Support\Facades\Auth;
@@ -83,7 +83,7 @@
                             @endif
                         </button>
 
-                        {{-- Panel notifikasi (REAL dari orders) --}}
+                        {{-- Panel notifikasi --}}
                         <div
                             class="absolute right-0 mt-2 w-80 bg-white text-gray-800 rounded-lg shadow-xl py-2
                                    opacity-0 pointer-events-none transform translate-y-2
@@ -174,26 +174,39 @@
                             </a>
                         </div>
 
-                        {{-- Search di tengah --}}
-                        <form action="{{ route('user.beranda') }}" method="GET"
-                              class="flex-1 hidden md:flex">
-                            <div class="flex items-stretch w-full bg-white rounded-md overflow-hidden">
-                                <input
-                                    type="text"
-                                    name="q"
-                                    value="{{ request('q') }}"
-                                    placeholder="Cari produk pertanian..."
-                                    class="flex-1 px-4 py-2 text-sm text-gray-800 focus:outline-none">
-                                <button type="submit"
-                                        class="px-4 flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5"
-                                         fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                                        <path stroke-linecap="round" stroke-linejoin="round"
-                                              d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" />
-                                    </svg>
-                                </button>
+                        {{-- ======================================================= --}}
+                        {{-- MODIFIKASI: Search & Suggestion List (Live Search)        --}}
+                        {{-- ======================================================= --}}
+                        <div class="flex-1 hidden md:block relative">
+                            <form action="{{ route('user.beranda') }}" method="GET" class="w-full">
+                                <div class="flex items-stretch w-full bg-white rounded-md overflow-hidden relative z-40">
+                                    <input
+                                        type="text"
+                                        name="q"
+                                        id="live-search-input"
+                                        value="{{ request('q') }}"
+                                        placeholder="Cari produk pertanian..."
+                                        autocomplete="off"
+                                        class="flex-1 px-4 py-2 text-sm text-gray-800 border-none focus:ring-0 focus:outline-none">
+                                    <button type="submit"
+                                            class="px-4 flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5"
+                                             fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                            <path stroke-linecap="round" stroke-linejoin="round"
+                                                  d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </form>
+
+                            {{-- Wadah untuk Suggestion List --}}
+                            <div id="suggestion-box" class="absolute left-0 right-0 top-full mt-1 bg-white rounded-md shadow-lg z-50 hidden border border-gray-200">
+                                <ul id="suggestion-list" class="max-h-60 overflow-y-auto text-sm text-gray-700">
+                                    {{-- List akan diisi oleh JavaScript --}}
+                                </ul>
                             </div>
-                        </form>
+                        </div>
+                        {{-- ======================================================= --}}
 
                         {{-- Keranjang di kanan search --}}
                         <a href="{{ route('user.cart.index') }}"
@@ -410,3 +423,124 @@
         </div>
     </div>
 </nav>
+
+{{-- ========================================================== --}}
+{{-- SCRIPT JAVASCRIPT UNTUK LIVE SEARCH & SUGGESTION LIST      --}}
+{{-- ========================================================== --}}
+@if($user &&$user->role === 'user')
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const searchInput = document.getElementById('live-search-input');
+        const suggestionBox = document.getElementById('suggestion-box');
+        const suggestionList = document.getElementById('suggestion-list');
+
+        // Pastikan elemen ada
+        if (!searchInput || !suggestionBox || !suggestionList) return;
+
+        let debounceTimer;
+
+        // 1. Fungsi Utama saat mengetik
+        searchInput.addEventListener('input', function() {
+            clearTimeout(debounceTimer);
+            const query = this.value;
+
+            // Jika input kosong, sembunyikan dropdown dan kembalikan grid ke awal
+            if (query.trim().length < 1) {
+                suggestionBox.classList.add('hidden');
+                updateProductGrid('');
+                return;
+            }
+
+            // Mempercepat respons menjadi 50ms agar terasa instan
+            debounceTimer = setTimeout(() => {
+                // A. Panggil Algoritma Sequential Search untuk Dropdown
+                fetch(`/live-search?q=${encodeURIComponent(query.trim())}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        suggestionList.innerHTML = ''; 
+
+                        if (data.length > 0) {
+                            data.forEach(product => {
+                                const li = document.createElement('li');
+                                li.className = 'px-4 py-2 hover:bg-emerald-50 cursor-pointer border-b border-gray-100 last:border-b-0 flex items-center gap-2';
+                                li.innerHTML = `
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" />
+                                    </svg>
+                                    <span>${product.nama_produk}</span>
+                                `;
+
+                                // Jika saran diklik, perbarui grid dan sembunyikan saran
+                                li.addEventListener('click', () => {
+                                    searchInput.value = product.nama_produk;
+                                    suggestionBox.classList.add('hidden');
+                                    updateProductGrid(product.nama_produk);
+                                });
+
+                                suggestionList.appendChild(li);
+                            });
+                            suggestionBox.classList.remove('hidden');
+                        } else {
+                            suggestionList.innerHTML = `
+                                <li class="px-4 py-3 text-gray-500 italic text-center">
+                                    Produk tidak ditemukan
+                                </li>`;
+                            suggestionBox.classList.remove('hidden');
+                        }
+                    });
+
+                // B. Panggil Fungsi Live Update Grid Produk secara Background (AJAX)
+                updateProductGrid(query.trim());
+
+            }, 50); // Delay diturunkan drastis agar tidak terasa jeda
+        });
+
+        // 2. Fungsi untuk Mengubah Card Produk tanpa Reload Halaman
+        function updateProductGrid(searchQuery) {
+            const gridContainer = document.getElementById('product-grid-container');
+            
+            if (!gridContainer) return; 
+
+            // Simpan filter kategori jika ada
+            const urlParams = new URLSearchParams(window.location.search);
+            let categoryParams = '';
+            if(urlParams.has('category')) {
+                categoryParams = `&category=${urlParams.get('category')}`;
+            }
+
+            // Ambil halaman beranda secara diam-diam (background fetch)
+            fetch(`/user/beranda?q=${encodeURIComponent(searchQuery)}${categoryParams}`)
+                .then(res => res.text())
+                .then(html => {
+                    const parser = new DOMParser();
+                    const doc = parser.parseFromString(html, 'text/html');
+                    
+                    // Ambil isi grid produk yang baru
+                    const newGrid = doc.getElementById('product-grid-container');
+
+                    if (newGrid) {
+                        // Timpa grid lama dengan grid baru (Tanpa efek opacity agar tidak berkedip)
+                        gridContainer.innerHTML = newGrid.innerHTML;
+                    }
+                })
+                .catch(error => {
+                    console.error('Grid update error:', error);
+                });
+        }
+
+        // 3. Sembunyikan suggestion box jika user klik di luar kotak
+        document.addEventListener('click', function(e) {
+            if (!searchInput.contains(e.target) && !suggestionBox.contains(e.target)) {
+                suggestionBox.classList.add('hidden');
+            }
+        });
+        
+        // 4. Tampilkan saran lagi jika input diklik dan ada isinya
+        searchInput.addEventListener('focus', function() {
+            if (this.value.trim().length > 0 && suggestionList.children.length > 0) {
+                suggestionBox.classList.remove('hidden');
+            }
+        });
+    });
+</script>
+@endif
