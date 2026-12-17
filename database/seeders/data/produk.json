@@ -1,0 +1,632 @@
+[
+ {
+  "nama": "Pupuk Urea 50 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk nitrogen tinggi untuk mempercepat pertumbuhan daun dan batang tanaman.",
+  "harga": 340000,
+  "stok": 60,
+  "berat": 50000,
+  "foto": "01-pupuk-urea-50-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Urea 1 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Kemasan eceran pupuk urea, cocok untuk kebun rumahan dan tanaman pot.",
+  "harga": 9500,
+  "stok": 200,
+  "berat": 1000,
+  "foto": "02-pupuk-urea-1-kg.jpg"
+ },
+ {
+  "nama": "Pupuk NPK Phonska 50 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk majemuk NPK untuk padi, jagung, dan sayuran, hasil panen lebih optimal.",
+  "harga": 360000,
+  "stok": 55,
+  "berat": 50000,
+  "foto": "03-pupuk-npk-phonska-50-kg.jpg"
+ },
+ {
+  "nama": "Pupuk NPK Mutiara 16-16-16 1 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk NPK seimbang untuk fase vegetatif dan generatif tanaman.",
+  "harga": 24000,
+  "stok": 150,
+  "berat": 1000,
+  "foto": "04-pupuk-npk-mutiara-16-16-16-1-kg.jpg"
+ },
+ {
+  "nama": "Pupuk NPK Mutiara 16-16-16 25 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Kemasan hemat NPK Mutiara untuk lahan skala menengah.",
+  "harga": 560000,
+  "stok": 40,
+  "berat": 25000,
+  "foto": "05-pupuk-npk-mutiara-16-16-16-25-kg.jpg"
+ },
+ {
+  "nama": "Pupuk TSP 50 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Sumber fosfor untuk merangsang pertumbuhan akar dan pembungaan.",
+  "harga": 420000,
+  "stok": 35,
+  "berat": 50000,
+  "foto": "06-pupuk-tsp-50-kg.jpg"
+ },
+ {
+  "nama": "Pupuk SP-36 50 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk fosfat untuk memperkuat perakaran dan meningkatkan hasil panen.",
+  "harga": 410000,
+  "stok": 35,
+  "berat": 50000,
+  "foto": "07-pupuk-sp-36-50-kg.jpg"
+ },
+ {
+  "nama": "Pupuk KCl (Kalium Klorida) 50 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Sumber kalium untuk meningkatkan kualitas buah dan ketahanan tanaman.",
+  "harga": 450000,
+  "stok": 30,
+  "berat": 50000,
+  "foto": "08-pupuk-kcl-kalium-klorida-50-kg.jpg"
+ },
+ {
+  "nama": "Pupuk ZA 50 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk amonium sulfat sumber nitrogen dan belerang, cocok untuk tebu dan padi.",
+  "harga": 230000,
+  "stok": 45,
+  "berat": 50000,
+  "foto": "09-pupuk-za-50-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Kompos Organik 25 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Kompos matang dari bahan organik, memperbaiki struktur dan kesuburan tanah.",
+  "harga": 85000,
+  "stok": 80,
+  "berat": 25000,
+  "foto": "10-pupuk-kompos-organik-25-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Kandang Sapi Fermentasi 10 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Kotoran sapi yang sudah difermentasi, aman dan tidak berbau menyengat.",
+  "harga": 35000,
+  "stok": 90,
+  "berat": 10000,
+  "foto": "11-pupuk-kandang-sapi-fermentasi-10-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Kandang Ayam 10 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk kandang ayam kaya nitrogen, cocok untuk sayuran daun.",
+  "harga": 32000,
+  "stok": 90,
+  "berat": 10000,
+  "foto": "12-pupuk-kandang-ayam-10-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Kascing (Bekas Cacing) 5 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk organik dari kotoran cacing tanah, kaya unsur hara mikro.",
+  "harga": 45000,
+  "stok": 70,
+  "berat": 5000,
+  "foto": "13-pupuk-kascing-bekas-cacing-5-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Organik Granul 1 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk organik berbentuk butiran, praktis ditabur di sekitar tanaman.",
+  "harga": 18000,
+  "stok": 120,
+  "berat": 1000,
+  "foto": "14-pupuk-organik-granul-1-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Cair Organik POC 1 liter",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk cair untuk semprot daun, melengkapi kebutuhan nutrisi tanaman.",
+  "harga": 42000,
+  "stok": 100,
+  "berat": 1100,
+  "foto": "15-pupuk-cair-organik-poc-1-liter.jpg"
+ },
+ {
+  "nama": "Pupuk Cair Bunga dan Buah 500 ml",
+  "kategori": "Pupuk",
+  "deskripsi": "Formula fosfor dan kalium tinggi untuk memacu pembungaan dan pembuahan.",
+  "harga": 38000,
+  "stok": 100,
+  "berat": 600,
+  "foto": "16-pupuk-cair-bunga-dan-buah-500-ml.jpg"
+ },
+ {
+  "nama": "Pupuk Daun Gandasil D 500 gram",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk daun mikro untuk fase vegetatif, larut sempurna dalam air.",
+  "harga": 65000,
+  "stok": 85,
+  "berat": 500,
+  "foto": "17-pupuk-daun-gandasil-d-500-gram.jpg"
+ },
+ {
+  "nama": "Pupuk Daun Gandasil B 500 gram",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk daun untuk fase generatif, membantu bunga dan buah tidak mudah rontok.",
+  "harga": 65000,
+  "stok": 85,
+  "berat": 500,
+  "foto": "18-pupuk-daun-gandasil-b-500-gram.jpg"
+ },
+ {
+  "nama": "Pupuk Hayati Bio Booster 1 liter",
+  "kategori": "Pupuk",
+  "deskripsi": "Mengandung mikroba bermanfaat untuk menyuburkan tanah dan menekan penyakit.",
+  "harga": 55000,
+  "stok": 75,
+  "berat": 1100,
+  "foto": "19-pupuk-hayati-bio-booster-1-liter.jpg"
+ },
+ {
+  "nama": "Pupuk Dolomit 25 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Menaikkan pH tanah asam sekaligus menyuplai kalsium dan magnesium.",
+  "harga": 75000,
+  "stok": 50,
+  "berat": 25000,
+  "foto": "20-pupuk-dolomit-25-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Kalsium Nitrat 1 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Mencegah busuk ujung buah pada tomat dan cabai.",
+  "harga": 48000,
+  "stok": 90,
+  "berat": 1000,
+  "foto": "21-pupuk-kalsium-nitrat-1-kg.jpg"
+ },
+ {
+  "nama": "Pupuk MKP (Mono Kalium Fosfat) 1 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Pupuk larut air tinggi fosfor dan kalium, cocok untuk fertigasi.",
+  "harga": 78000,
+  "stok": 60,
+  "berat": 1000,
+  "foto": "22-pupuk-mkp-mono-kalium-fosfat-1-kg.jpg"
+ },
+ {
+  "nama": "Pupuk Humat Cair 1 liter",
+  "kategori": "Pupuk",
+  "deskripsi": "Asam humat untuk memperbaiki serapan hara dan kesuburan tanah.",
+  "harga": 60000,
+  "stok": 65,
+  "berat": 1100,
+  "foto": "23-pupuk-humat-cair-1-liter.jpg"
+ },
+ {
+  "nama": "Pupuk Sekam Bakar 10 kg",
+  "kategori": "Pupuk",
+  "deskripsi": "Media tanam dan pembenah tanah dari sekam padi yang dibakar.",
+  "harga": 28000,
+  "stok": 100,
+  "berat": 10000,
+  "foto": "24-pupuk-sekam-bakar-10-kg.jpg"
+ },
+ {
+  "nama": "Bibit Cabai Rawit Hibrida 10 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Benih cabai rawit hibrida, daya tumbuh tinggi dan produktif.",
+  "harga": 35000,
+  "stok": 120,
+  "berat": 10,
+  "foto": "25-bibit-cabai-rawit-hibrida-10-gram.jpg"
+ },
+ {
+  "nama": "Bibit Cabai Merah Keriting 10 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Benih cabai merah keriting tahan penyakit layu, buah panjang dan merah mengkilap.",
+  "harga": 38000,
+  "stok": 120,
+  "berat": 10,
+  "foto": "26-bibit-cabai-merah-keriting-10-gram.jpg"
+ },
+ {
+  "nama": "Bibit Cabai Besar TM 999 10 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Cabai besar dengan buah lebat dan tahan simpan.",
+  "harga": 40000,
+  "stok": 100,
+  "berat": 10,
+  "foto": "27-bibit-cabai-besar-tm-999-10-gram.jpg"
+ },
+ {
+  "nama": "Bibit Tomat Servo F1 5 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Tomat hibrida dengan buah besar dan seragam.",
+  "harga": 32000,
+  "stok": 100,
+  "berat": 5,
+  "foto": "28-bibit-tomat-servo-f1-5-gram.jpg"
+ },
+ {
+  "nama": "Bibit Tomat Cherry 5 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Tomat cherry manis, cocok untuk ditanam di pot atau polybag.",
+  "harga": 30000,
+  "stok": 100,
+  "berat": 5,
+  "foto": "29-bibit-tomat-cherry-5-gram.jpg"
+ },
+ {
+  "nama": "Bibit Terong Ungu Panjang 10 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Terong ungu panjang, produktif dan mudah dibudidayakan.",
+  "harga": 18000,
+  "stok": 110,
+  "berat": 10,
+  "foto": "30-bibit-terong-ungu-panjang-10-gram.jpg"
+ },
+ {
+  "nama": "Bibit Kangkung Darat 100 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Kangkung panen cepat sekitar 25 hari setelah tanam.",
+  "harga": 15000,
+  "stok": 150,
+  "berat": 100,
+  "foto": "31-bibit-kangkung-darat-100-gram.jpg"
+ },
+ {
+  "nama": "Bibit Bayam Hijau 50 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Bayam hijau tumbuh cepat, cocok untuk lahan sempit.",
+  "harga": 12000,
+  "stok": 150,
+  "berat": 50,
+  "foto": "32-bibit-bayam-hijau-50-gram.jpg"
+ },
+ {
+  "nama": "Bibit Sawi Pakcoy 20 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Sawi pakcoy renyah dengan batang putih tebal.",
+  "harga": 16000,
+  "stok": 130,
+  "berat": 20,
+  "foto": "33-bibit-sawi-pakcoy-20-gram.jpg"
+ },
+ {
+  "nama": "Bibit Selada Keriting 10 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Selada keriting segar, cocok untuk hidroponik maupun tanah.",
+  "harga": 22000,
+  "stok": 100,
+  "berat": 10,
+  "foto": "34-bibit-selada-keriting-10-gram.jpg"
+ },
+ {
+  "nama": "Bibit Timun Hibrida 20 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Timun hibrida dengan buah panjang dan renyah.",
+  "harga": 20000,
+  "stok": 110,
+  "berat": 20,
+  "foto": "35-bibit-timun-hibrida-20-gram.jpg"
+ },
+ {
+  "nama": "Bibit Semangka Non-Biji 10 biji",
+  "kategori": "Bibit",
+  "deskripsi": "Semangka tanpa biji, rasa manis dan daging buah merah.",
+  "harga": 45000,
+  "stok": 70,
+  "berat": 10,
+  "foto": "36-bibit-semangka-non-biji-10-biji.jpg"
+ },
+ {
+  "nama": "Bibit Melon Golden 10 biji",
+  "kategori": "Bibit",
+  "deskripsi": "Melon kuning dengan aroma harum dan tekstur renyah.",
+  "harga": 42000,
+  "stok": 70,
+  "berat": 10,
+  "foto": "37-bibit-melon-golden-10-biji.jpg"
+ },
+ {
+  "nama": "Bibit Jagung Manis Hibrida 250 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Jagung manis hibrida, tongkol besar dan biji rapat.",
+  "harga": 40000,
+  "stok": 100,
+  "berat": 250,
+  "foto": "38-bibit-jagung-manis-hibrida-250-gram.jpg"
+ },
+ {
+  "nama": "Bibit Jagung Pakan Hibrida 1 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Jagung hibrida hasil tinggi untuk pakan maupun konsumsi.",
+  "harga": 65000,
+  "stok": 80,
+  "berat": 1000,
+  "foto": "39-bibit-jagung-pakan-hibrida-1-kg.jpg"
+ },
+ {
+  "nama": "Bibit Padi Inpari 32 5 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Padi varietas unggul, tahan wereng dan potensi hasil tinggi.",
+  "harga": 85000,
+  "stok": 60,
+  "berat": 5000,
+  "foto": "40-bibit-padi-inpari-32-5-kg.jpg"
+ },
+ {
+  "nama": "Bibit Padi Ciherang 5 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Varietas padi yang banyak dipakai petani, adaptif di banyak lahan.",
+  "harga": 80000,
+  "stok": 60,
+  "berat": 5000,
+  "foto": "41-bibit-padi-ciherang-5-kg.jpg"
+ },
+ {
+  "nama": "Bibit Kacang Panjang 100 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Kacang panjang produktif, polong panjang dan renyah.",
+  "harga": 17000,
+  "stok": 120,
+  "berat": 100,
+  "foto": "42-bibit-kacang-panjang-100-gram.jpg"
+ },
+ {
+  "nama": "Bibit Buncis Tegak 100 gram",
+  "kategori": "Bibit",
+  "deskripsi": "Buncis tegak tanpa para-para, panen sekitar 50 hari.",
+  "harga": 25000,
+  "stok": 100,
+  "berat": 100,
+  "foto": "43-bibit-buncis-tegak-100-gram.jpg"
+ },
+ {
+  "nama": "Bibit Kacang Tanah 1 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Benih kacang tanah berdaya tumbuh tinggi untuk lahan kering.",
+  "harga": 38000,
+  "stok": 90,
+  "berat": 1000,
+  "foto": "44-bibit-kacang-tanah-1-kg.jpg"
+ },
+ {
+  "nama": "Bibit Kedelai Grobogan 1 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Kedelai berbiji besar dan umur panen genjah.",
+  "harga": 30000,
+  "stok": 90,
+  "berat": 1000,
+  "foto": "45-bibit-kedelai-grobogan-1-kg.jpg"
+ },
+ {
+  "nama": "Bibit Bawang Merah Bima 1 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Umbi bibit bawang merah varietas Bima Brebes.",
+  "harga": 55000,
+  "stok": 80,
+  "berat": 1000,
+  "foto": "46-bibit-bawang-merah-bima-1-kg.jpg"
+ },
+ {
+  "nama": "Bibit Jahe Merah 1 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Rimpang jahe merah untuk bibit, kandungan minyak atsiri tinggi.",
+  "harga": 30000,
+  "stok": 70,
+  "berat": 1000,
+  "foto": "47-bibit-jahe-merah-1-kg.jpg"
+ },
+ {
+  "nama": "Bibit Kunyit 1 kg",
+  "kategori": "Bibit",
+  "deskripsi": "Rimpang kunyit pilihan untuk ditanam atau dijadikan bumbu.",
+  "harga": 22000,
+  "stok": 70,
+  "berat": 1000,
+  "foto": "48-bibit-kunyit-1-kg.jpg"
+ },
+ {
+  "nama": "Bibit Singkong Mukibat (Stek)",
+  "kategori": "Bibit",
+  "deskripsi": "Stek singkong mukibat yang umbinya besar dan banyak.",
+  "harga": 8000,
+  "stok": 100,
+  "berat": 300,
+  "foto": "49-bibit-singkong-mukibat-stek.jpg"
+ },
+ {
+  "nama": "Bibit Pepaya California Tinggi 40 cm",
+  "kategori": "Bibit",
+  "deskripsi": "Bibit pepaya California buah manis, cepat berbuah.",
+  "harga": 15000,
+  "stok": 60,
+  "berat": 800,
+  "foto": "50-bibit-pepaya-california-tinggi-40-cm.jpg"
+ },
+ {
+  "nama": "Cangkul Baja Gagang Kayu",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Cangkul baja kuat untuk mengolah tanah dan membuat bedengan.",
+  "harga": 85000,
+  "stok": 40,
+  "berat": 2200,
+  "foto": "51-cangkul-baja-gagang-kayu.jpg"
+ },
+ {
+  "nama": "Sabit Baja Gagang Kayu",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Sabit tajam untuk memotong rumput dan memanen padi.",
+  "harga": 45000,
+  "stok": 50,
+  "berat": 350,
+  "foto": "52-sabit-baja-gagang-kayu.jpg"
+ },
+ {
+  "nama": "Parang Babat 18 inci",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Parang untuk membersihkan semak dan memangkas ranting.",
+  "harga": 65000,
+  "stok": 40,
+  "berat": 700,
+  "foto": "53-parang-babat-18-inci.jpg"
+ },
+ {
+  "nama": "Garpu Tanah 4 Mata",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Garpu tanah untuk membalik kompos dan menggemburkan tanah.",
+  "harga": 72000,
+  "stok": 35,
+  "berat": 1500,
+  "foto": "54-garpu-tanah-4-mata.jpg"
+ },
+ {
+  "nama": "Sekop Tanah Besi",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Sekop untuk memindahkan tanah, pasir, dan pupuk.",
+  "harga": 55000,
+  "stok": 50,
+  "berat": 1300,
+  "foto": "55-sekop-tanah-besi.jpg"
+ },
+ {
+  "nama": "Sekop Tangan Stainless",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Sekop kecil untuk menanam bibit dan memindahkan tanaman pot.",
+  "harga": 25000,
+  "stok": 80,
+  "berat": 250,
+  "foto": "56-sekop-tangan-stainless.jpg"
+ },
+ {
+  "nama": "Gunting Pangkas Tanaman",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Gunting pangkas tajam untuk merapikan ranting dan memanen buah.",
+  "harga": 48000,
+  "stok": 60,
+  "berat": 300,
+  "foto": "57-gunting-pangkas-tanaman.jpg"
+ },
+ {
+  "nama": "Gunting Stek Bonsai",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Gunting presisi untuk pemangkasan tanaman hias dan bonsai.",
+  "harga": 58000,
+  "stok": 45,
+  "berat": 250,
+  "foto": "58-gunting-stek-bonsai.jpg"
+ },
+ {
+  "nama": "Gergaji Pangkas Lipat",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Gergaji lipat praktis untuk memotong cabang pohon.",
+  "harga": 70000,
+  "stok": 40,
+  "berat": 400,
+  "foto": "59-gergaji-pangkas-lipat.jpg"
+ },
+ {
+  "nama": "Garu Besi 14 Gigi",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Garu untuk meratakan tanah dan mengumpulkan sisa gulma.",
+  "harga": 60000,
+  "stok": 40,
+  "berat": 1100,
+  "foto": "60-garu-besi-14-gigi.jpg"
+ },
+ {
+  "nama": "Sprayer Punggung Manual 16 liter",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Penyemprot punggung manual untuk pestisida, herbisida, dan pupuk cair.",
+  "harga": 250000,
+  "stok": 30,
+  "berat": 3500,
+  "foto": "61-sprayer-punggung-manual-16-liter.jpg"
+ },
+ {
+  "nama": "Sprayer Elektrik 16 liter",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Sprayer baterai isi ulang, lebih hemat tenaga dan merata.",
+  "harga": 420000,
+  "stok": 25,
+  "berat": 4500,
+  "foto": "62-sprayer-elektrik-16-liter.jpg"
+ },
+ {
+  "nama": "Sprayer Tangan 1 liter",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Semprotan kecil untuk tanaman pot dan pupuk daun.",
+  "harga": 22000,
+  "stok": 100,
+  "berat": 250,
+  "foto": "63-sprayer-tangan-1-liter.jpg"
+ },
+ {
+  "nama": "Selang Air Taman 20 meter",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Selang fleksibel anti-pecah untuk penyiraman kebun.",
+  "harga": 95000,
+  "stok": 50,
+  "berat": 2000,
+  "foto": "64-selang-air-taman-20-meter.jpg"
+ },
+ {
+  "nama": "Gembor Plastik 10 liter",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Penyiram tanaman dengan kepala shower halus.",
+  "harga": 35000,
+  "stok": 60,
+  "berat": 500,
+  "foto": "65-gembor-plastik-10-liter.jpg"
+ },
+ {
+  "nama": "Polybag Tanam 35x35 (isi 50)",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Polybag hitam tebal untuk menanam cabai, tomat, dan terong.",
+  "harga": 40000,
+  "stok": 100,
+  "berat": 1000,
+  "foto": "66-polybag-tanam-35x35-isi-50.jpg"
+ },
+ {
+  "nama": "Tray Semai 72 Lubang",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Tray untuk menyemai benih agar akar tidak rusak saat dipindah.",
+  "harga": 12000,
+  "stok": 150,
+  "berat": 150,
+  "foto": "67-tray-semai-72-lubang.jpg"
+ },
+ {
+  "nama": "Mulsa Plastik Hitam Perak 1 roll",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Mulsa penahan gulma dan menjaga kelembapan tanah.",
+  "harga": 480000,
+  "stok": 20,
+  "berat": 8000,
+  "foto": "68-mulsa-plastik-hitam-perak-1-roll.jpg"
+ },
+ {
+  "nama": "Sarung Tangan Berkebun",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Sarung tangan berlapis karet yang nyaman dan anti-licin.",
+  "harga": 20000,
+  "stok": 120,
+  "berat": 120,
+  "foto": "69-sarung-tangan-berkebun.jpg"
+ },
+ {
+  "nama": "Meteran Tanah dan pH Meter",
+  "kategori": "Alat Pertanian",
+  "deskripsi": "Alat ukur pH dan kelembapan tanah untuk menentukan kebutuhan pupuk.",
+  "harga": 90000,
+  "stok": 40,
+  "berat": 300,
+  "foto": "70-meteran-tanah-dan-ph-meter.jpg"
+ }
+]
