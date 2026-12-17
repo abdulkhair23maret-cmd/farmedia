@@ -65,7 +65,7 @@ class ProductController extends Controller
     }
 
     /**
-     * Simpan produk baru (Hanya Mitra)
+- Simpan produk baru (Hanya Mitra)
      */
     public function store(Request $request)
     {
@@ -82,7 +82,11 @@ class ProductController extends Controller
             'harga'            => 'required|numeric|min:0',
             'stok'             => 'required|integer|min:0',
             'berat'            => 'nullable|numeric|min:0',
-            'foto_produk'      => 'nullable|image|mimes:jpg,jpeg,png|max:2048',
+            'foto_produk'      => 'nullable|image|mimes:jpg,jpeg,png,webp|max:4096',
+        ], [
+            'foto_produk.image' => 'File yang diunggah harus berupa gambar.',
+            'foto_produk.mimes' => 'Format foto produk harus JPG, JPEG, PNG, atau WEBP.',
+            'foto_produk.max'   => 'Ukuran foto produk maksimal 4 MB.',
         ]);
 
         if ($request->hasFile('foto_produk')) {
@@ -99,9 +103,9 @@ class ProductController extends Controller
     }
 
     /**
-     * Form edit produk
-     * - Admin: bisa edit semua produk
-     * - Mitra: hanya produk miliknya
+- Form edit produk
+- - Admin: bisa edit semua produk
+- - Mitra: hanya produk miliknya
      */
     public function edit(Product $product)
 {
@@ -156,7 +160,11 @@ class ProductController extends Controller
         'harga'            => 'required|numeric|min:0',
         'stok'             => 'required|integer|min:0',
         'berat'            => 'nullable|numeric|min:0',
-        'foto_produk'      => 'nullable|image|mimes:jpg,jpeg,png|max:2048',
+        'foto_produk'      => 'nullable|image|mimes:jpg,jpeg,png,webp|max:4096',
+    ], [
+        'foto_produk.image' => 'File yang diunggah harus berupa gambar.',
+        'foto_produk.mimes' => 'Format foto produk harus JPG, JPEG, PNG, atau WEBP.',
+        'foto_produk.max'   => 'Ukuran foto produk maksimal 4 MB.',
     ]);
 
     if ($request->hasFile('foto_produk')) {
